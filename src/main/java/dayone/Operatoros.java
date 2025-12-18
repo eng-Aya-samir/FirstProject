@@ -20,10 +20,9 @@ public class Operatoros{
          System.out.printf("The sum of a and b is: %d%n", a*b);
          System.out.printf("The sum of a and b is: %d%n", b/a);
          System.out.printf("The sum of a and b is: %d%n", b-a);
-
-        //nt x=17;
-      // int y=5;
-       //System.out.println(x%y); //2
+         int x=17;
+         int y=5;
+         System.out.println(x%y); //2
          System.out.println(a>b);
          System.out.println(a<b);
          System.out.println(a>=b);
