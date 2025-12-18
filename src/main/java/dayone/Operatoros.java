@@ -14,9 +14,8 @@ public class Operatoros{
 
 
          System.out.println("The sum of int a and int b is: "+result);
-      //  System.out.println(a+b);
-       //  System.out.println("The sum of int a and int b is: "+a+b);
-       // System.out.println("The sum of int a and int b is: "+(a+b));
+         System.out.println(a+b);System.out.println("The sum of int a and int b is: "+a+b);
+         System.out.println("The sum of int a and int b is: "+(a+b));
          System.out.printf("The sum of a and b is: %d%n", a+b);
          System.out.printf("The sum of a and b is: %d%n", a*b);
          System.out.printf("The sum of a and b is: %d%n", b/a);
