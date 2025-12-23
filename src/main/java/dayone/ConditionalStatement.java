@@ -34,6 +34,7 @@ public class ConditionalStatement {
                   System.out.println("The number is zero");
               }
 
+              System.out.println("Hello from day2 branch");
 
           }
 
